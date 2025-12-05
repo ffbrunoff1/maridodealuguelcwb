@@ -204,7 +204,7 @@ export default function Footer() {
                 © {new Date().getFullYear()} Marido de Aluguel Cwb. Todos os direitos reservados.
               </p>
               <p className="mt-1">
-                Criado com <em><a href="https://papum.ai" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 transition-colors duration-300">Papum</a></em>
+                Criado com <a href="https://papum.ai" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 transition-colors duration-300"><em>Papum</em></a>
               </p>
             </motion.div>
 
